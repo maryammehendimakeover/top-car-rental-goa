@@ -28,6 +28,48 @@ footer{background:#030f0d;padding:48px 0 20px}.footer-grid{display:grid;grid-tem
 @media(max-width:900px){.links{gap:15px}.links a{font-size:11px}.fleet-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.contact-grid{gap:35px}}
 @media(max-width:680px){.wrap{width:calc(100% - 34px)}.announcement .wrap{justify-content:center;text-align:center}.announcement .hide-mobile{display:none}.nav{height:70px}.brand-name{font-size:15px}.links{display:none;position:absolute;top:70px;left:0;right:0;padding:12px 22px 20px;background:#071816;border-bottom:1px solid #24423c;flex-direction:column;align-items:stretch;gap:0}.links.open{display:flex}.links a{padding:12px 0;border-bottom:1px solid #1e3932;font-size:13px}.nav>.btn{display:none}.menu{display:block}.hero{min-height:620px;background-position:60% center}.hero:after{inset:9px}.hero-content{padding:75px 0}.hero h1{font-size:clamp(49px,13vw,68px)}.hero p{font-size:14px}.hero-actions .btn{width:100%}.hero-meta{gap:12px 18px;margin-top:34px;font-size:9px}.quickgrid{grid-template-columns:1fr}.quick{padding:14px 4px;border-right:0;border-bottom:1px solid #24423b}.quick:last-child{border-bottom:0}section{padding:70px 0}.section-top{display:block;margin-bottom:30px}.section-top h2,.about-copy h2,.contact-copy h2{font-size:42px}.section-top p{margin-top:15px}.fleet-grid{grid-template-columns:1fr}.fleet-photo{height:220px}.service-grid{grid-template-columns:1fr 1fr;gap:9px}.service{min-height:200px}.service-content{left:12px;right:10px;bottom:13px}.service-content h3{font-size:17px}.service-content p{font-size:10px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:32px}.about-collage{gap:8px}.about-collage img{height:290px}.about-collage img:last-child{height:220px;margin-top:35px}.ticks{gap:10px}.ticks span{font-size:11px}.dest-grid{grid-template-columns:1fr 1fr;gap:9px}.destination{height:220px}.destination:first-child{grid-column:span 2;height:240px}.destination div{left:14px;bottom:14px}.destination h3{font-size:21px}.form-card{padding:22px}.hours .wrap{align-items:flex-start;flex-direction:column}.footer-grid{grid-template-columns:1fr;gap:20px}.copyright{flex-direction:column;gap:7px;text-align:center}.float-wa{right:10px;bottom:10px;padding:12px 14px}}
 @media(max-width:360px){.service-grid{grid-template-columns:1fr}.service{min-height:220px}.hero h1{font-size:47px}}
+
+/* FINAL READABILITY + IMAGE PRESENTATION FIXES */
+.detail{min-width:0;grid-template-columns:42px minmax(0,1fr);width:100%}
+.detail>div{min-width:0;width:100%}
+.detail address{display:block;width:100%;max-width:100%;white-space:normal;overflow-wrap:normal;word-break:normal;line-height:1.8}
+.detail a{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.contact-details{width:100%;max-width:100%}
+.service{background:#0d2924;min-width:0}
+.service img{object-fit:contain;object-position:center;background:#0d2924;opacity:1;padding:0}
+.service:after{inset:48% 0 0;background:linear-gradient(0deg,#03110ff5 0%,#03110fa8 58%,transparent 100%)}
+.service-content{left:16px;right:14px;bottom:15px;text-shadow:0 1px 4px #000}
+.service-content h3{color:#fff!important}
+.service-content p{color:#e3eae5!important}
+.service-content small{color:#f0d6a2!important}
+.fleet-photo{background:#0b211e}
+.fleet-photo img{object-fit:contain;background:#0b211e}
+.fleet-info h3{color:#fff!important}
+.fleet-info p{color:#c2cec7!important}
+.fleet-info small{color:#e0c28a!important}
+.section-top h2,.about-copy h2,.contact-copy h2{color:#f7f5ee!important}
+.section-top p,.about-copy p,.contact-copy p{color:#c1cec7!important}
+.detail strong,.field label{color:#e5c78e!important}
+.detail a,.detail address{color:#f1f3ed!important}
+.quick b{color:#fff!important}
+.quick small{color:#c0ccc5!important}
+.form-card h3{color:#fff!important}
+.form-card>p{color:#c1cec7!important}
+.form-card .field input,.form-card .field select,.form-card .field textarea{color:#fff!important}
+.form-card .field input::placeholder,.form-card .field textarea::placeholder{color:#9eafa6!important}
+.btn,.btn.green{color:#081b17!important}
+.btn.ghost{color:#fff!important}
+@media(max-width:680px){
+ .service{min-height:230px}
+ .service img{object-fit:contain}
+ .service-content{left:12px;right:10px;bottom:12px}
+ .detail{grid-template-columns:36px minmax(0,1fr);gap:10px}
+ .detail-icon{width:36px;height:36px}
+ .detail address{font-size:12px;line-height:1.75}
+ .detail a{font-size:12px}
+ .fleet-photo{height:210px}
+}
+
 </style>
 </head>
 <body>
@@ -46,18 +88,18 @@ footer{background:#030f0d;padding:48px 0 20px}.footer-grid{display:grid;grid-tem
 <article class="fleet-card"><div class="fleet-photo"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Car ready for a scenic drive"></div><div class="fleet-info"><small>03 · Airport / Railway</small><h3>Pickup & Drop</h3><p>Convenient transfers for tourists, families and business travellers arriving or departing Goa.</p><a class="btn green" href="https://wa.me/918530020627?text=I%20need%20an%20airport%20or%20railway%20transfer.">Enquire Now ↗</a></div></article>
 </div></div></section>
 <section class="services" id="services"><div class="wrap"><div class="section-top"><div><div class="label">Travel Beyond The Usual</div><h2>One Local Contact.<br>So Many Ways To Go.</h2></div><p>Plan a beach day, discover historic landmarks or travel farther afield. Ask about these trip and transfer options.</p></div><div class="service-grid">
-<article class="service"><img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85" alt="Goa beach"><div class="service-content"><small>01 · Coastal escapes</small><h3>North Goa Sightseeing</h3><p>Beaches, forts, markets and popular attractions.</p></div></article>
-<article class="service"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="South Goa coastline"><div class="service-content"><small>02 · Slow down</small><h3>South Goa Sightseeing</h3><p>Serene beaches, heritage churches and temples.</p></div></article>
-<article class="service"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=900&q=85" alt="Goa nightlife"><div class="service-content"><small>03 · After dark</small><h3>Casino Pickup & Drop</h3><p>Convenient rides to and from popular casinos.</p></div></article>
-<article class="service"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="Arabian Sea"><div class="service-content"><small>04 · On the water</small><h3>Dolphin Trip Transfers</h3><p>Get to your dolphin-watching experience with ease.</p></div></article>
-<article class="service"><img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=900&q=85" alt="Dudhsagar waterfall"><div class="service-content"><small>05 · Nature escape</small><h3>Dudhsagar Waterfall</h3><p>Comfortable travel towards Goa’s spectacular falls.</p></div></article>
-<article class="service"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=85" alt="Coastal landscape"><div class="service-content"><small>06 · Beyond Goa</small><h3>Gokarna & Murudeshwar</h3><p>Long-distance coastal and spiritual journeys.</p></div></article>
+<article class="service"><img src="https://pub-d8970c901de34c218926ebf4be1ed09a.r2.dev/destinations/candolim.jpg" alt="Goa beach"><div class="service-content"><small>01 · Coastal escapes</small><h3>North Goa Sightseeing</h3><p>Beaches, forts, markets and popular attractions.</p></div></article>
+<article class="service"><img src="https://mediaim.expedia.com/destination/2/7983f2e8f7cd029dfdd865bf83ef404f.jpg" alt="South Goa coastline"><div class="service-content"><small>02 · Slow down</small><h3>South Goa Sightseeing</h3><p>Serene beaches, heritage churches and temples.</p></div></article>
+<article class="service"><img src="https://pub-d8970c901de34c218926ebf4be1ed09a.r2.dev/destinations/fort-aguada.jpg" alt="Goa nightlife"><div class="service-content"><small>03 · After dark</small><h3>Casino Pickup & Drop</h3><p>Convenient rides to and from popular casinos.</p></div></article>
+<article class="service"><img src="https://mediaim.expedia.com/destination/2/7983f2e8f7cd029dfdd865bf83ef404f.jpg" alt="Arabian Sea"><div class="service-content"><small>04 · On the water</small><h3>Dolphin Trip Transfers</h3><p>Get to your dolphin-watching experience with ease.</p></div></article>
+<article class="service"><img src="https://captureatrip-cms-storage.s3.ap-south-1.amazonaws.com/Dudhsagar_Falls_0a6f7c58d4.webp" alt="Dudhsagar waterfall"><div class="service-content"><small>05 · Nature escape</small><h3>Dudhsagar Waterfall</h3><p>Comfortable travel towards Goa’s spectacular falls.</p></div></article>
+<article class="service"><img src="https://mediaim.expedia.com/destination/2/7983f2e8f7cd029dfdd865bf83ef404f.jpg" alt="Coastal landscape"><div class="service-content"><small>06 · Beyond Goa</small><h3>Gokarna & Murudeshwar</h3><p>Long-distance coastal and spiritual journeys.</p></div></article>
 </div></div></section>
-<section class="about"><div class="wrap about-grid"><div class="about-collage"><img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=900&q=85" alt="Candolim Goa beach"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=700&q=85" alt="Goa sea and coastline"></div><div class="about-copy"><div class="label">Your Local Travel Contact</div><h2>Good Roads.<br>Great Goa Memories.</h2><p>Top Car Rental & Taxi Service is based in Candolim, Goa. The service offers car rentals, taxi travel, airport and railway transfers, sightseeing trips and outstation journeys. Get in touch to discuss your route and travel requirements.</p><div class="ticks"><span><b>✦</b> Car rental enquiries</span><span><b>✦</b> Taxi service</span><span><b>✦</b> Airport transfers</span><span><b>✦</b> Goa sightseeing</span></div><a class="btn" href="https://wa.me/918530020627?text=Hello%2C%20please%20share%20your%20travel%20options.">Talk To Us ↗</a></div></div></section>
+<section class="about"><div class="wrap about-grid"><div class="about-collage"><img src="https://pub-d8970c901de34c218926ebf4be1ed09a.r2.dev/destinations/candolim.jpg" alt="Candolim Beach in Goa"><img src="https://pub-d8970c901de34c218926ebf4be1ed09a.r2.dev/destinations/fort-aguada.jpg" alt="Fort Aguada coastline in Goa"></div><div class="about-copy"><div class="label">Your Local Travel Contact</div><h2>Good Roads.<br>Great Goa Memories.</h2><p>Top Car Rental & Taxi Service is based in Candolim, Goa. The service offers car rentals, taxi travel, airport and railway transfers, sightseeing trips and outstation journeys. Get in touch to discuss your route and travel requirements.</p><div class="ticks"><span><b>✦</b> Car rental enquiries</span><span><b>✦</b> Taxi service</span><span><b>✦</b> Airport transfers</span><span><b>✦</b> Goa sightseeing</span></div><a class="btn" href="https://wa.me/918530020627?text=Hello%2C%20please%20share%20your%20travel%20options.">Talk To Us ↗</a></div></div></section>
 <section class="destinations" id="goa"><div class="wrap"><div class="section-top"><div><div class="label">The Goa Edit</div><h2>Find Your Kind<br>Of Coastline.</h2></div><p>From North Goa’s lively shores to South Goa’s quieter stretches, there’s always another place to discover.</p></div><div class="dest-grid">
 <div class="destination"><img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=85" alt="Goa beach and palm trees"><div><small>Beach days & landmarks</small><h3>North Goa</h3></div></div>
-<div class="destination"><img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=85" alt="South Goa beach"><div><small>Quiet shores</small><h3>South Goa</h3></div></div>
-<div class="destination"><img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=900&q=85" alt="Waterfall surrounded by forest"><div><small>Nature & adventure</small><h3>Dudhsagar</h3></div></div>
+<div class="destination"><img src="https://mediaim.expedia.com/destination/2/7983f2e8f7cd029dfdd865bf83ef404f.jpg" alt="South Goa beach"><div><small>Quiet shores</small><h3>South Goa</h3></div></div>
+<div class="destination"><img src="https://captureatrip-cms-storage.s3.ap-south-1.amazonaws.com/Dudhsagar_Falls_0a6f7c58d4.webp" alt="Waterfall surrounded by forest"><div><small>Nature & adventure</small><h3>Dudhsagar</h3></div></div>
 </div></div></section>
 <section class="contact" id="contact"><div class="wrap contact-grid"><div class="contact-copy"><div class="label">Let’s Get You Moving</div><h2>Where Would<br>You Like To Go?</h2><p>Share your pickup point, destination and preferred date. Contact the team directly to discuss your ride.</p><div class="contact-details">
 <div class="detail"><span class="detail-icon">☎</span><div><strong>Call Us</strong><a href="tel:+918530020627">+91 85300 20627</a></div></div>
